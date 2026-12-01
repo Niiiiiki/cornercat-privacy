@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>喵迹 Cornercat · Privacy Policy</title>
+<title>Cornercat Privacy Policy</title>
 <style>
 :root { --lime:#C6F432; --ink:#2B3A00; --text:#1C1C1E; --text2:#6B6B70; --bg:#FFFFFF; --soft:#F4FBDD; }
 @media (prefers-color-scheme: dark) { :root { --text:#F2F2F4; --text2:#A0A0A6; --bg:#0F0F10; --soft:#1E2410; } }
@@ -28,9 +28,9 @@ strong { font-weight:650; }
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="brand">喵迹 · Cornercat</div><nav><button data-lang="zh">中文</button><button data-lang="en">English</button><button data-lang="ja">日本語</button></nav></div></header>
+<header><div class="wrap"><div class="brand">Cornercat</div><nav><button data-lang="zh">中文</button><button data-lang="en">English</button><button data-lang="ja">日本語</button></nav></div></header>
 <main class="wrap">
-<article lang="zh-Hans" id="zh" hidden>
+<article lang="zh-Hans" id="zh" data-brand="喵迹" data-title="喵迹 隐私政策" hidden>
 <h1>喵迹（Cornercat）隐私政策</h1>
 <p>生效日期：2026 年 12 月 1 日</p>
 <p>喵迹（英文名 Cornercat）是一个记录和照看街头流浪猫的 App，由个人开发者 Bin Niki 开发和运营。下面说清楚 App 用到了哪些信息、存在哪里、谁能看到，以及你怎么删掉它们。</p>
@@ -112,7 +112,7 @@ strong { font-weight:650; }
 <h2>联系我们</h2>
 <p>邮箱：<a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
 </article>
-<article lang="en" id="en" hidden>
+<article lang="en" id="en" data-brand="Cornercat" data-title="Cornercat Privacy Policy" hidden>
 <h1>Cornercat Privacy Policy</h1>
 <p>Effective date: December 1, 2026</p>
 <p>Cornercat is an app for recording and looking after street cats. It is developed and run by an individual developer, Bin Niki. This policy explains what information the app uses, where it is stored, who can see it, and how you can delete it.</p>
@@ -194,7 +194,7 @@ strong { font-weight:650; }
 <h2>Contact</h2>
 <p>Email: <a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
 </article>
-<article lang="ja" id="ja" hidden>
+<article lang="ja" id="ja" data-brand="Cornercat" data-title="Cornercat プライバシーポリシー" hidden>
 <h1>Cornercat プライバシーポリシー</h1>
 <p>施行日：2026年12月1日</p>
 <p>Cornercat は、街で出会った猫を記録し、見守るためのアプリです。個人開発者 Bin Niki が開発・運営しています。このポリシーでは、アプリが使う情報、その保存場所、見られる人、そして削除の方法を説明します。</p>
@@ -281,7 +281,10 @@ strong { font-weight:650; }
 const pick = l => {
   document.querySelectorAll('article').forEach(a => a.hidden = a.id !== l);
   document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
-  document.documentElement.lang = document.getElementById(l).lang;
+  const a = document.getElementById(l);
+  document.documentElement.lang = a.lang;
+  document.querySelector('.brand').textContent = a.dataset.brand;
+  document.title = a.dataset.title;
   try { history.replaceState(null, '', '#' + l); } catch (e) {}
 };
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => pick(b.dataset.lang));

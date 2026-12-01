@@ -1,4 +1,4 @@
-# 喵迹 / Cornercat 隐私政策
+# Cornercat privacy policy
 
 公开网页：https://niiiiiki.github.io/cornercat-privacy/
 
