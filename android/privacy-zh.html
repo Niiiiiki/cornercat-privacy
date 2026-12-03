@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>喵迹（Cornercat）隐私政策 · Android</title>
+<style>
+:root { --lime:#C6F432; --ink:#2B3A00; --text:#1C1C1E; --text2:#6B6B70; --bg:#FFFFFF; --soft:#F4FBDD; }
+@media (prefers-color-scheme: dark) { :root { --text:#F2F2F4; --text2:#A0A0A6; --bg:#0F0F10; --soft:#1E2410; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Helvetica Neue", sans-serif; }
+header { background:var(--lime); color:var(--ink); padding:28px 20px 20px; }
+header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.brand { font-weight:800; font-size:22px; letter-spacing:-.01em; }
+nav { display:flex; flex-wrap:wrap; gap:6px; }
+nav a, nav button { font:inherit; font-size:15px; border:0; border-radius:999px; padding:6px 14px; cursor:pointer;
+  background:rgba(43,58,0,.1); color:var(--ink); }
+nav button[aria-pressed="true"] { background:var(--ink); color:var(--lime); }
+.wrap { max-width:720px; margin:0 auto; }
+main { padding:8px 20px 64px; }
+h1 { font-size:28px; line-height:1.25; margin:28px 0 4px; }
+h1 + p { color:var(--text2); margin-top:0; }
+h2 { font-size:20px; margin:36px 0 8px; }
+ul { padding-left:1.2em; } li { margin:6px 0; }
+a { color:inherit; text-decoration-color:var(--lime); text-decoration-thickness:2px; text-underline-offset:3px; }
+strong { font-weight:650; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">Cornercat</div><nav><a lang="zh-Hans" href="privacy-zh.html">中文</a><a lang="zh-Hant" href="privacy-zh-Hant.html">繁體中文</a><a lang="en" href="privacy-en.html">English</a><a lang="ja" href="privacy-ja.html">日本語</a><a lang="ko" href="privacy-ko.html">한국어</a><a lang="tr" href="privacy-tr.html">Türkçe</a><a lang="th" href="privacy-th.html">ไทย</a></nav></div></header>
+<main class="wrap">
+<article lang="zh-Hans" id="zh" data-brand="喵迹" data-title="喵迹（Cornercat）隐私政策 · Android">
+<h1>喵迹（Cornercat）隐私政策 · Android</h1>
+<p>生效日期：2026 年 12 月 3 日</p>
+<p>喵迹安卓版由个人开发者 Bin Niki 运营。中国大陆版提供本机记录功能，没有账号、共享档案、猫友圈或付费打赏。海外版可另外登录、分享或选择打赏。本机记录无需注册。</p>
+<h2>手机上保存的内容和权限</h2>
+<p>猫咪原始照片、贴纸、故事、族谱、照片拍摄日期和遇见地点保存在 App 的私有空间。打开相机时请求相机权限；定位只在使用 App 时读取。系统备份若已开启，数据可能随设备备份进入你的备份账号。</p>
+<p>从相册导入时，可以用系统选择器选一张、多张照片，或授权读取指定文件夹。选择扫描整个相册时才申请读取照片的权限；系统若只允许部分照片，就只扫描授权部分。识别、抠图和相似度计算在手机上进行。确认后保存所选记录。可在系统设置中撤回权限。</p>
+<p>在设置中导出数据时，ZIP 包含猫咪资料、照片和遇见地点的精确坐标。系统分享面板让你决定把文件交给谁。</p>
+<h2>海外版的账号与共享</h2>
+<p>邮箱验证码由 Resend 发送。也可用 Google 登录：你在 Google 选择账号，喵迹将 Google 提供的身份凭证交给 Supabase 验证并建立会话。账号关联邮箱和用户编号；喵迹不会收到 Google 密码。其他守护者不会看到你的登录邮箱。</p>
+<p>登录后，新收下的猫默认开启共享档案，你可以在设置里更改默认值。共享档案保存在 Supabase（日本东京）。寻找相似档案时使用约 500 米的网格、片区和本机提取的外观特征；档案还可包含你给猫起的名字、资料、健康状态、守护关系、遇见时间和是否现场遇见。附近的人可能看到大致区域和守护人数。可在猫咪档案里关闭共享。标为「我家的猫」会关闭分享。</p>
+<p>猫友圈通过邀请码加入。你在圈里使用的昵称和成员身份对圈友可见。把猫分享到指定圈后，Supabase 会存储猫的抠图贴纸、名字、特征、健康状态，以及最近一次带定位记录的精确经纬度和时间（如果有），供该圈成员查看。圈友可留下见到它或健康状态的记录。你可以将它从圈里移除。发送邀请码时，由你在系统分享面板选择应用和收件人。</p>
+<p><strong>举报和屏蔽</strong>：你举报一份档案时，上传的是哪份档案、举报理由和时间。举报名字或资料时，App 会在你的手机上屏蔽相关的守护者，之后不再给你看他们写的内容。我们会在 24 小时内处理举报，删除违规内容，必要时封禁账号。</p>
+<h2>安卓使用的服务</h2>
+<p>OpenFreeMap 提供地图，数据来自 OpenStreetMap；加载地图会发送网络地址和所看的区域。系统地名服务及备用 Photon 服务会按功能收到搜索词、查询中心或待解析的坐标。向 Photon 搜索地点时，查询中心的经纬度保留两位小数。Google ML Kit 在设备上识别猫和生成贴纸；Google Play 服务可能下载模型、收集组件运行信息。原始照片不会交给这些服务识别。</p>
+<p>Supabase 提供账号、共享和界面文案。检查文案只请求所选语言，不附带账号、档案、照片或位置。打开法律网页时，GitHub Pages 会收到网络地址和请求的语言页面。离线时使用内置文档和翻译。</p>
+<p>海外版如提供 Google Play 打赏，购买由 Google Play 处理。喵迹使用商品编号和购买凭证核验交易，不读取银行卡信息。打赏用于开发维护，所有功能都可免费使用。本机诊断信息不上传；没有广告，不出售用户数据。</p>
+<h2>防滥用</h2>
+<p>为了防止有人刷数据，服务器会记下每个账号在一段时间里做了多少次共享操作（只有账号编号、操作类型和时间），超过上限会暂时拒绝。这些记录只用来限流。</p>
+<h2>保存多久</h2>
+<ul>
+<li>手机上的数据：一直保留，直到你删掉这只猫，或删掉 App。</li>
+<li>账号和共享档案里你的记录：一直保留，直到你删掉这只猫或删除账号。只删掉 App 不会删掉服务器上的数据，请先在 App 里删除账号，或者联系我们。</li>
+<li>防滥用的操作记录：只保留判断限流需要的时间。</li>
+</ul>
+<h2>你的权利</h2>
+<p>你可以随时查看、修改、关掉共享，或删除自己的数据和账号，上面说了怎么做。如果你想让我们帮你导出或删除服务器上的数据，或者对这份政策有任何问题，请写信到下面的邮箱。我们会在 30 天内回复。</p>
+<h2>儿童</h2>
+<p>Cornercat 不面向 13 岁以下的儿童，也不会有意收集儿童的个人信息。</p>
+<h2>政策更新</h2>
+<p>如果这份政策有变化，我们会更新上面的生效日期。改动较大时，会在 App 里提示你。</p>
+<h2>联系我们</h2>
+<p>邮箱：<a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cornercat プライバシーポリシー · Android</title>
+<style>
+:root { --lime:#C6F432; --ink:#2B3A00; --text:#1C1C1E; --text2:#6B6B70; --bg:#FFFFFF; --soft:#F4FBDD; }
+@media (prefers-color-scheme: dark) { :root { --text:#F2F2F4; --text2:#A0A0A6; --bg:#0F0F10; --soft:#1E2410; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Helvetica Neue", sans-serif; }
+header { background:var(--lime); color:var(--ink); padding:28px 20px 20px; }
+header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.brand { font-weight:800; font-size:22px; letter-spacing:-.01em; }
+nav { display:flex; flex-wrap:wrap; gap:6px; }
+nav a, nav button { font:inherit; font-size:15px; border:0; border-radius:999px; padding:6px 14px; cursor:pointer;
+  background:rgba(43,58,0,.1); color:var(--ink); }
+nav button[aria-pressed="true"] { background:var(--ink); color:var(--lime); }
+.wrap { max-width:720px; margin:0 auto; }
+main { padding:8px 20px 64px; }
+h1 { font-size:28px; line-height:1.25; margin:28px 0 4px; }
+h1 + p { color:var(--text2); margin-top:0; }
+h2 { font-size:20px; margin:36px 0 8px; }
+ul { padding-left:1.2em; } li { margin:6px 0; }
+a { color:inherit; text-decoration-color:var(--lime); text-decoration-thickness:2px; text-underline-offset:3px; }
+strong { font-weight:650; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">Cornercat</div><nav><a lang="zh-Hans" href="privacy-zh.html">中文</a><a lang="zh-Hant" href="privacy-zh-Hant.html">繁體中文</a><a lang="en" href="privacy-en.html">English</a><a lang="ja" href="privacy-ja.html">日本語</a><a lang="ko" href="privacy-ko.html">한국어</a><a lang="tr" href="privacy-tr.html">Türkçe</a><a lang="th" href="privacy-th.html">ไทย</a></nav></div></header>
+<main class="wrap">
+<article lang="ja" id="ja" data-brand="Cornercat" data-title="Cornercat プライバシーポリシー · Android">
+<h1>Cornercat プライバシーポリシー · Android</h1>
+<p>施行日：2026年12月3日</p>
+<p>Android 版 Cornercat は個人開発者 Bin Niki が運営しています。中国本土版は端末内での記録に対応し、アカウント、共有プロフィール、猫友サークル、有料チップはありません。海外版ではログイン、共有、チップを選べます。端末内での記録に登録は不要です。</p>
+<h2>端末に保存する情報と権限</h2>
+<p>元の写真、ステッカー、物語、家系図、撮影日、出会った場所はアプリ専用の領域に保存します。カメラ使用時にカメラ権限を求め、位置情報はアプリ使用中に取得します。システムのバックアップを有効にすると、端末のバックアップ先にも保存される場合があります。</p>
+<p>システムの選択画面で写真を1枚または複数選ぶか、フォルダへのアクセスを許可できます。ライブラリ全体を調べる場合は写真の権限を求めます。一部のみ許可した場合、対象はその写真だけです。猫の認識、切り抜き、類似判定は端末内で行い、確認後に記録を保存します。権限はシステム設定で取り消せます。</p>
+<p>設定から書き出す ZIP ファイルには猫の情報、写真、出会った場所の正確な座標が含まれます。共有先はシステムの共有画面で選びます。</p>
+<h2>海外版のアカウントと共有</h2>
+<p>メールの確認コードは Resend が配信します。Google ログインでは Google でアカウントを選び、Cornercat が Google の本人確認トークンを Supabase に渡して認証します。アカウントにはメールアドレスと利用者 ID が紐づきます。Google のパスワードは受け取りません。ほかの見守り人にはログイン用メールアドレスは表示されません。</p>
+<p>ログイン後、新しく記録する猫のプロフィール共有は初期設定でオンです。初期設定は変更できます。共有プロフィールは Supabase（日本・東京）に保存します。照合には約500メートルの区画、地域名、端末で算出した外見の特徴を使います。名前、特徴、健康状態、見守りへの参加、目撃日時、現地で会ったかどうかを記録できます。近くの利用者に大まかな地域と見守り人数が表示されることがあります。プロフィールで共有をオフにでき、「うちの子」にすると共有は停止します。</p>
+<p>猫友サークルは招待コードで参加し、メンバー同士でニックネームと参加状況を確認できます。猫を特定のサークルに共有すると、切り抜きステッカー、名前、特徴、健康状態、位置付きの最新の目撃記録があればその正確な緯度・経度と日時を Supabase に保存し、そのサークルのメンバーに表示します。メンバーは目撃や健康状態を記録できます。猫はサークルから削除できます。招待コードを送るアプリと宛先は共有画面で選びます。</p>
+<p><strong>報告とブロック</strong>：プロフィールを報告すると、どのプロフィールか、報告の理由、日時がアップロードされます。名前や情報を報告すると、アプリはあなたのスマホ上で関係する見守り人をブロックし、それ以降その人たちが書いた内容は表示されなくなります。報告は24時間以内に対応し、違反している内容を削除し、必要に応じてアカウントを停止します。</p>
+<h2>Android で利用するサービス</h2>
+<p>地図は OpenStreetMap のデータを使う OpenFreeMap が提供し、ネットワークアドレスと表示範囲を受け取ります。端末の地名検索サービスと予備の Photon は、検索語、検索中心または照会する座標を受け取る場合があります。Photon の地名検索には中心座標を小数点以下2桁に丸めて送ります。Google ML Kit は端末で猫の認識と切り抜きを行います。Google Play 開発者サービスがモデルを取得し、コンポーネントの利用情報を収集することがあります。認識のために元の写真を送信することはありません。</p>
+<p>Supabase はアカウント、共有、画面翻訳を提供します。翻訳のリクエストには言語が含まれ、アカウント、猫のプロフィール、写真、位置は含まれません。法的文書を開くと GitHub Pages にネットワークアドレスと対象言語のページが伝わります。オフラインでは内蔵の文書と翻訳を使います。</p>
+<p>海外版で Google Play のチップを利用できる場合、購入は Google Play が処理します。アプリは商品 ID と購入トークンで取引を確認し、カード情報を取得しません。チップは開発・保守を支えます。すべての機能は無料です。端末の診断情報は送信しません。広告はなく、利用者の情報を販売しません。</p>
+<h2>不正利用の防止</h2>
+<p>データを不正に大量送信されないように、サーバーでは各アカウントが一定時間内に共有の操作を何回したかを記録しています（記録するのはアカウント番号、操作の種類、日時だけです）。上限を超えると、一時的に受け付けなくなります。この記録は回数制限のためだけに使います。</p>
+<h2>保存期間</h2>
+<ul>
+<li>スマホの中のデータ：その猫を削除するか、アプリを削除するまで保存されます。</li>
+<li>アカウントと、共有プロフィールにあるあなたの記録：その猫を削除するか、アカウントを削除するまで保存されます。アプリを削除しただけではサーバー上のデータは消えません。先にアプリでアカウントを削除するか、私たちにご連絡ください。</li>
+<li>不正利用防止のための操作記録：回数制限の判断に必要な期間だけ保存します。</li>
+</ul>
+<h2>あなたの権利</h2>
+<p>あなたはいつでも、自分のデータを確認、修正、共有のオフ、またはデータやアカウントの削除ができます。方法は上で説明したとおりです。サーバー上のデータの書き出しや削除を私たちに依頼したい場合や、このポリシーについてご質問がある場合は、下のメールアドレスまでご連絡ください。30日以内にお返事します。</p>
+<h2>お子さま</h2>
+<p>Cornercat は13歳未満のお子さまを対象としておらず、お子さまの個人情報を意図して集めることもありません。</p>
+<h2>ポリシーの更新</h2>
+<p>このポリシーに変更があった場合は、上の施行日を更新します。大きな変更があるときは、アプリ内でお知らせします。</p>
+<h2>お問い合わせ</h2>
+<p>メール：<a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+</main>
+
+</body>
+</html>
