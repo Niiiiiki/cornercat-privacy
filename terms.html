@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cornercat</title>
+<style>
+:root { --lime:#C6F432; --ink:#2B3A00; --text:#1C1C1E; --text2:#6B6B70; --bg:#FFFFFF; --soft:#F4FBDD; }
+@media (prefers-color-scheme: dark) { :root { --text:#F2F2F4; --text2:#A0A0A6; --bg:#0F0F10; --soft:#1E2410; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text);
+  font:17px/1.65 -apple-system, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Helvetica Neue", sans-serif; }
+header { background:var(--lime); color:var(--ink); padding:28px 20px 20px; }
+header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.brand { font-weight:800; font-size:22px; letter-spacing:-.01em; }
+nav { display:flex; flex-wrap:wrap; gap:6px; }
+nav a, nav button { font:inherit; font-size:15px; border:0; border-radius:999px; padding:6px 14px; cursor:pointer;
+  background:rgba(43,58,0,.1); color:var(--ink); }
+nav button[aria-pressed="true"] { background:var(--ink); color:var(--lime); }
+.wrap { max-width:720px; margin:0 auto; }
+main { padding:8px 20px 64px; }
+h1 { font-size:28px; line-height:1.25; margin:28px 0 4px; }
+h1 + p { color:var(--text2); margin-top:0; }
+h2 { font-size:20px; margin:36px 0 8px; }
+ul { padding-left:1.2em; } li { margin:6px 0; }
+a { color:inherit; text-decoration-color:var(--lime); text-decoration-thickness:2px; text-underline-offset:3px; }
+strong { font-weight:650; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand">Cornercat</div><nav><button data-lang="zh">中文</button><button data-lang="zh-Hant">繁體中文</button><button data-lang="en">English</button><button data-lang="ja">日本語</button><button data-lang="ko">한국어</button><button data-lang="tr">Türkçe</button><button data-lang="th">ไทย</button></nav></div></header>
+<main class="wrap">
+<article lang="zh-Hans" id="zh" data-brand="喵迹" data-title="喵迹（Cornercat）用户协议" hidden>
+<h1>喵迹（Cornercat）用户协议</h1>
+<p>生效日期：2026 年 12 月 6 日</p>
+<p>喵迹（英文名 Cornercat）由个人开发者 Bin Niki 开发和运营。使用 App 就表示你同意这份协议。登录账号、使用共享档案前，请一定读完下面「共享档案的规矩」。</p>
+<h2>谁可以用</h2>
+<ul>
+<li>你需要年满 13 岁。</li>
+<li>不登录也能使用全部本机功能。只有共享档案需要账号。</li>
+<li>一个人一个账号。不要用别人的邮箱或冒充别人。</li>
+</ul>
+<h2>共享档案的规矩</h2>
+<p>共享档案里的名字和资料，遇见过同一只猫的其他守护者都能看到。我们对不当内容零容忍。你不可以写：</p>
+<ul>
+<li>骂人、侮辱、骚扰、威胁任何人的内容。</li>
+<li>色情、暴力、仇恨或歧视的内容。</li>
+<li>伤害动物、教人伤害动物的内容。</li>
+<li>广告、推广、联系方式、链接。</li>
+<li>别人的个人信息，比如姓名、住址、电话。</li>
+<li>故意写错的资料，或者故意把不同的猫合并到一起。</li>
+</ul>
+<p>App 会过滤一部分明显不当的词，但过滤做不到完全。你写的内容由你自己负责。</p>
+<h2>举报和屏蔽</h2>
+<ul>
+<li>看到不当的名字或资料，可以在猫的档案页右上角「更多」里举报这份档案，或者在「也叫」的名字列表里屏蔽某个名字。</li>
+<li>屏蔽后，你不会再看到那些守护者写的内容。</li>
+<li>我们会在收到举报后 24 小时内处理：删除违规内容，并停用发布者的账号。</li>
+</ul>
+<h2>你的内容</h2>
+<ul>
+<li>你拍的照片和你在手机上写的内容都归你，照片不会上传。</li>
+<li>你在共享档案里写的名字和资料，你允许我们把它们显示给这只猫的其他守护者。删掉这只猫或删除账号后，它们会一起删掉。</li>
+</ul>
+<h2>照看流浪猫时</h2>
+<ul>
+<li>App 里的资料是大家一起补充的，可能不准确。猫受伤或生病时，请联系兽医或当地的动物救助机构。</li>
+<li>照看流浪猫时注意自身安全，遵守当地的法律法规，尊重别人的住所和隐私。</li>
+</ul>
+<h2>停用账号</h2>
+<p>如果你违反这份协议，我们可以删除你的内容、停用你的账号，不另行通知。你可以随时在设置里删除自己的账号。</p>
+<h2>免责</h2>
+<p>App 按现状提供。我们会尽力保证服务正常，但不保证一直可用、没有错误。在法律允许的范围内，我们不对因使用 App 造成的间接损失负责。</p>
+<h2>第三方模型和数据</h2>
+<p>App 在手机上认猫用的模型基于 Meta 的 DINOv3，按 DINOv3 许可（DINOv3 License）使用，许可全文随 App 一起提供。认同一只猫的那部分用 Cat Individual Images 数据集训练（由 Tzu-Yuan Lin 收集，CC BY 4.0）。按 DINOv3 许可，不得对模型反向工程，也不得用于军事等受出口管制的用途。</p>
+<p>自动猜花色、毛长和年龄的那部分，用 Google Open Images 数据集里猫的照片训练（照片由各自的作者以 CC BY 2.0 授权，标注以 CC BY 4.0 授权）。照片作者名单：<a href="https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html">https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html</a></p>
+<h2>协议更新</h2>
+<p>协议有变化时，我们会更新上面的生效日期。改动较大时，会在 App 里提示你。更新后继续使用，就表示你同意新的协议。</p>
+<h2>联系我们</h2>
+<p>邮箱：<a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+<article lang="zh-Hant" id="zh-Hant" data-brand="喵跡" data-title="喵跡（Cornercat）使用者條款" hidden>
+<h1>喵跡（Cornercat）使用者條款</h1>
+<p>生效日期：2026 年 12 月 6 日</p>
+<p>喵跡（英文名 Cornercat）由個人開發者 Bin Niki 開發和營運。使用 App 就表示你同意這份條款。登入帳號、使用共享檔案前，請一定讀完下面「共享檔案的規矩」。</p>
+<h2>誰可以用</h2>
+<ul>
+<li>你需要年滿 13 歲。</li>
+<li>不登入也能使用全部本機功能。只有共享檔案需要帳號。</li>
+<li>一個人一個帳號。不要用別人的電子郵件或冒充別人。</li>
+</ul>
+<h2>共享檔案的規矩</h2>
+<p>共享檔案裡的名字和資料，遇見過同一隻貓的其他守護者都能看到。我們對不當內容零容忍。你不可以寫：</p>
+<ul>
+<li>罵人、侮辱、騷擾、威脅任何人的內容。</li>
+<li>色情、暴力、仇恨或歧視的內容。</li>
+<li>傷害動物、教人傷害動物的內容。</li>
+<li>廣告、推廣、聯絡方式、連結。</li>
+<li>別人的個人資訊，比如姓名、住址、電話。</li>
+<li>故意寫錯的資料，或者故意把不同的貓合併到一起。</li>
+</ul>
+<p>App 會過濾一部分明顯不當的詞，但過濾做不到完全。你寫的內容由你自己負責。</p>
+<h2>舉報和封鎖</h2>
+<ul>
+<li>看到不當的名字或資料，可以在貓的檔案頁右上角「更多」裡舉報這份檔案，或者在「也叫」的名字列表裡封鎖某個名字。</li>
+<li>封鎖後，你不會再看到那些守護者寫的內容。</li>
+<li>我們會在收到舉報後 24 小時內處理：刪除違規內容，並停用發布者的帳號。</li>
+</ul>
+<h2>你的內容</h2>
+<ul>
+<li>你拍的照片和你在手機上寫的內容都歸你，照片不會上傳。</li>
+<li>你在共享檔案裡寫的名字和資料，你允許我們把它們顯示給這隻貓的其他守護者。刪掉這隻貓或刪除帳號後，它們會一起刪掉。</li>
+</ul>
+<h2>照看流浪貓時</h2>
+<ul>
+<li>App 裡的資料是大家一起補充的，可能不準確。貓受傷或生病時，請聯絡獸醫或當地的動物救援機構。</li>
+<li>照看流浪貓時注意自身安全，遵守當地的法律法規，尊重別人的住所和隱私。</li>
+</ul>
+<h2>停用帳號</h2>
+<p>如果你違反這份條款，我們可以刪除你的內容、停用你的帳號，不另行通知。你可以隨時在設定裡刪除自己的帳號。</p>
+<h2>免責</h2>
+<p>App 按現狀提供。我們會盡力保證服務正常，但不保證一直可用、沒有錯誤。在法律允許的範圍內，我們不對因使用 App 造成的間接損失負責。</p>
+<h2>第三方模型和資料</h2>
+<p>App 在手機上認貓用的模型基於 Meta 的 DINOv3，依 DINOv3 授權（DINOv3 License）使用，授權全文隨 App 一起提供。認出同一隻貓的那部分以 Cat Individual Images 資料集訓練（由 Tzu-Yuan Lin 收集，CC BY 4.0）。依 DINOv3 授權，不得對模型進行逆向工程，也不得用於軍事等受出口管制的用途。</p>
+<p>自動猜花色、毛長和年齡的那部分，用 Google Open Images 資料集裡貓的照片訓練（照片由各自的作者以 CC BY 2.0 授權，標註以 CC BY 4.0 授權）。照片作者名單：<a href="https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html">https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html</a></p>
+<h2>條款更新</h2>
+<p>條款有變化時，我們會更新上面的生效日期。改動較大時，會在 App 裡提示你。更新後繼續使用，就表示你同意新的條款。</p>
+<h2>聯絡我們</h2>
+<p>電子郵件：<a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+<article lang="en" id="en" data-brand="Cornercat" data-title="Cornercat Terms of Use" hidden>
+<h1>Cornercat Terms of Use</h1>
+<p>Effective date: December 6, 2026</p>
+<p>Cornercat is developed and run by an individual developer, Bin Niki. By using the app, you agree to these terms. Before you sign in or use shared profiles, please be sure to read &quot;Rules for shared profiles&quot; below.</p>
+<h2>Who can use it</h2>
+<ul>
+<li>You must be at least 13 years old.</li>
+<li>You can use every on-device feature without signing in. You only need an account for shared profiles.</li>
+<li>One account per person. Do not use someone else&#x27;s email or pretend to be someone else.</li>
+</ul>
+<h2>Rules for shared profiles</h2>
+<p>Names and details in shared profiles can be seen by every other guardian who has met the same cat. We have zero tolerance for inappropriate content. You must not write:</p>
+<ul>
+<li>Content that insults, abuses, harasses or threatens anyone.</li>
+<li>Sexual, violent, hateful or discriminatory content.</li>
+<li>Content that harms animals or teaches others to harm animals.</li>
+<li>Ads, promotions, contact details or links.</li>
+<li>Other people&#x27;s personal information, such as names, addresses or phone numbers.</li>
+<li>Details you know are wrong, or deliberately merging different cats into one.</li>
+</ul>
+<p>The app filters out some clearly inappropriate words, but the filter is not perfect. You are responsible for what you write.</p>
+<h2>Reporting and blocking</h2>
+<ul>
+<li>If you see an inappropriate name or details, you can report the profile from &quot;More&quot; at the top right of the cat&#x27;s page, or block a name in the &quot;Also called&quot; list of names.</li>
+<li>Once you block, you will not see content from those guardians again.</li>
+<li>We handle reports within 24 hours of receiving them: we remove content that breaks the rules and suspend the poster&#x27;s account.</li>
+</ul>
+<h2>Your content</h2>
+<ul>
+<li>The photos you take and what you write on your phone belong to you. Photos are never uploaded.</li>
+<li>For the names and details you write in shared profiles, you allow us to show them to the cat&#x27;s other guardians. They are deleted when you delete the cat or delete your account.</li>
+</ul>
+<h2>Looking after street cats</h2>
+<ul>
+<li>Details in the app are added by many people and may not be accurate. If a cat is hurt or sick, please contact a vet or a local animal rescue group.</li>
+<li>Stay safe when looking after street cats, follow local laws and rules, and respect other people&#x27;s homes and privacy.</li>
+</ul>
+<h2>Account suspension</h2>
+<p>If you break these terms, we may remove your content and suspend your account without further notice. You can delete your own account in Settings at any time.</p>
+<h2>Disclaimer</h2>
+<p>The app is provided as is. We do our best to keep the service running, but we do not promise it will always be available or free of errors. To the extent the law allows, we are not responsible for indirect losses caused by using the app.</p>
+<h2>Third-party models and data</h2>
+<p>The on-device model that recognises cats is based on Meta&#x27;s DINOv3 and is used under the DINOv3 License; a full copy of the license is included with the app. The part that tells individual cats apart was trained on the Cat Individual Images dataset (collected by Tzu-Yuan Lin, CC BY 4.0). Under the DINOv3 License, the model may not be reverse engineered or used for military or other export-controlled purposes.</p>
+<p>The part that suggests coat colour, coat length and age was trained on cat photos from Google&#x27;s Open Images dataset (photos licensed by their authors under CC BY 2.0; annotations under CC BY 4.0). Photo credits: <a href="https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html">https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html</a></p>
+<h2>Changes to these terms</h2>
+<p>If these terms change, we will update the effective date above. For bigger changes, we will let you know in the app. If you keep using the app after an update, you agree to the new terms.</p>
+<h2>Contact us</h2>
+<p>Email: <a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+<article lang="ja" id="ja" data-brand="Cornercat" data-title="Cornercat 利用規約" hidden>
+<h1>Cornercat 利用規約</h1>
+<p>施行日：2026年12月6日</p>
+<p>Cornercat は、個人開発者の Bin Niki が開発・運営しています。アプリを使うことで、この規約に同意したものとみなされます。アカウントにログインして共有プロフィールを使う前に、下の「共有プロフィールのルール」を必ず最後まで読んでください。</p>
+<h2>利用できる人</h2>
+<ul>
+<li>13歳以上である必要があります。</li>
+<li>ログインしなくても、端末内の機能はすべて使えます。アカウントが必要なのは共有プロフィールだけです。</li>
+<li>アカウントはひとり1つです。他人のメールアドレスを使ったり、他人になりすましたりしないでください。</li>
+</ul>
+<h2>共有プロフィールのルール</h2>
+<p>共有プロフィールの名前や情報は、同じ猫に出会ったほかの見守り人全員に見えます。不適切な内容は一切許可しません。次のような内容は書かないでください。</p>
+<ul>
+<li>誰かをののしる、侮辱する、嫌がらせをする、脅す内容。</li>
+<li>性的、暴力的、憎悪や差別をあおる内容。</li>
+<li>動物を傷つける内容や、動物を傷つける方法を教える内容。</li>
+<li>広告、宣伝、連絡先、リンク。</li>
+<li>他人の個人情報（名前、住所、電話番号など）。</li>
+<li>わざと間違えて書いた情報や、わざと別々の猫をひとつにまとめること。</li>
+</ul>
+<p>アプリは明らかに不適切な言葉の一部をフィルターで除外しますが、完全には防げません。あなたが書いた内容の責任はあなた自身にあります。</p>
+<h2>報告とブロック</h2>
+<ul>
+<li>不適切な名前や情報を見つけたら、猫のプロフィールページ右上の「もっと見る」からそのプロフィールを報告するか、「別名」の名前リストでその名前をブロックできます。</li>
+<li>ブロックすると、その見守り人たちが書いた内容は表示されなくなります。</li>
+<li>報告を受けてから24時間以内に対応し、違反している内容を削除して、投稿した人のアカウントを停止します。</li>
+</ul>
+<h2>あなたのコンテンツ</h2>
+<ul>
+<li>あなたが撮った写真と、スマホで書いた内容はあなたのものです。写真がアップロードされることはありません。</li>
+<li>共有プロフィールに書いた名前や情報を、その猫のほかの見守り人に表示することを、あなたは私たちに許可したものとします。その猫を削除するか、アカウントを削除すると、それらも一緒に削除されます。</li>
+</ul>
+<h2>外猫を見守るときは</h2>
+<ul>
+<li>アプリの情報はみんなで追加したもので、正確でない場合があります。猫がケガをしたり病気になったりしたときは、獣医師や地域の動物保護団体に連絡してください。</li>
+<li>外猫を見守るときは自分の安全に気をつけ、地域の法律や規則を守り、ほかの人の住まいとプライバシーを尊重してください。</li>
+</ul>
+<h2>アカウントの停止</h2>
+<p>あなたがこの規約に違反した場合、私たちは事前の通知なしに、あなたの内容を削除し、アカウントを停止することがあります。あなたはいつでも、設定から自分のアカウントを削除できます。</p>
+<h2>免責</h2>
+<p>アプリは現状のまま提供されます。サービスが正常に動くよう努めますが、常に使えることや、エラーがないことは保証しません。法律で認められる範囲で、アプリの利用によって生じた間接的な損害について責任を負いません。</p>
+<h2>第三者のモデルとデータ</h2>
+<p>端末内で猫を見分けるモデルは Meta の DINOv3 をもとにしており、DINOv3 ライセンス（DINOv3 License）に従って使用しています。ライセンス全文はアプリに同梱しています。同じ猫かどうかを見分ける部分は Cat Individual Images データセット（Tzu-Yuan Lin 収集、CC BY 4.0）で学習しました。DINOv3 ライセンスにより、モデルのリバースエンジニアリングや、軍事など輸出規制の対象となる用途への利用はできません。</p>
+<p>毛色・毛の長さ・年齢を推定する部分は、Google の Open Images データセットに含まれる猫の写真で学習しました（写真は各撮影者による CC BY 2.0、アノテーションは CC BY 4.0）。写真のクレジット：<a href="https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html">https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html</a></p>
+<h2>規約の更新</h2>
+<p>規約に変更があった場合は、上の施行日を更新します。大きな変更があるときは、アプリ内でお知らせします。更新後もアプリを使い続けた場合は、新しい規約に同意したものとみなされます。</p>
+<h2>お問い合わせ</h2>
+<p>メール：<a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+<article lang="ko" id="ko" data-brand="Cornercat" data-title="Cornercat 이용약관" hidden>
+<h1>Cornercat 이용약관</h1>
+<p>시행일: 2026년 12월 6일</p>
+<p>Cornercat은 개인 개발자 Bin Niki가 만들고 운영해요. 앱을 사용하면 이 약관에 동의하는 거예요. 계정에 로그인하거나 공유 프로필을 쓰기 전에, 아래 ‘공유 프로필 규칙’을 꼭 끝까지 읽어 주세요.</p>
+<h2>누가 쓸 수 있나요</h2>
+<ul>
+<li>만 13세 이상이어야 해요.</li>
+<li>로그인하지 않아도 휴대폰 안의 기능은 전부 쓸 수 있어요. 계정은 공유 프로필에만 필요해요.</li>
+<li>한 사람당 계정 하나예요. 다른 사람의 이메일을 쓰거나 다른 사람인 척하지 마세요.</li>
+</ul>
+<h2>공유 프로필 규칙</h2>
+<p>공유 프로필 속 이름과 정보는 같은 고양이를 만난 다른 지킴이 모두가 볼 수 있어요. 부적절한 내용은 절대 허용하지 않아요. 다음 내용은 쓰면 안 돼요.</p>
+<ul>
+<li>누군가를 욕하거나, 모욕하거나, 괴롭히거나, 위협하는 내용.</li>
+<li>음란하거나, 폭력적이거나, 혐오나 차별을 담은 내용.</li>
+<li>동물을 해치거나, 동물을 해치는 방법을 알려 주는 내용.</li>
+<li>광고, 홍보, 연락처, 링크.</li>
+<li>이름, 주소, 전화번호 같은 다른 사람의 개인정보.</li>
+<li>일부러 틀리게 적은 정보, 또는 일부러 다른 고양이들을 하나로 합치는 것.</li>
+</ul>
+<p>앱이 눈에 띄게 부적절한 단어 일부를 걸러 내지만, 완벽하게 걸러 낼 수는 없어요. 내가 쓴 내용은 내가 책임져요.</p>
+<h2>신고와 차단</h2>
+<ul>
+<li>부적절한 이름이나 정보를 보면, 고양이 프로필 페이지 오른쪽 위 ‘더 보기’에서 이 프로필을 신고하거나, ‘다른 이름’ 목록에서 특정 이름을 차단할 수 있어요.</li>
+<li>차단하면 그 지킴이들이 쓴 내용은 더 이상 보이지 않아요.</li>
+<li>신고를 받으면 24시간 안에 처리해요: 규칙을 어긴 내용을 지우고, 올린 사람의 계정을 정지해요.</li>
+</ul>
+<h2>내 콘텐츠</h2>
+<ul>
+<li>내가 찍은 사진과 휴대폰에 적은 내용은 모두 내 것이고, 사진은 업로드되지 않아요.</li>
+<li>공유 프로필에 적은 이름과 정보는 이 고양이의 다른 지킴이에게 보여 주는 것을 허락하는 거예요. 이 고양이를 지우거나 계정을 삭제하면 함께 지워져요.</li>
+</ul>
+<h2>길고양이를 돌볼 때</h2>
+<ul>
+<li>앱 속 정보는 모두가 함께 채운 것이라 정확하지 않을 수 있어요. 고양이가 다쳤거나 아플 때는 수의사나 지역 동물 구조 단체에 연락해 주세요.</li>
+<li>길고양이를 돌볼 때는 자신의 안전을 먼저 챙기고, 지역 법규를 지키고, 다른 사람의 집과 사생활을 존중해 주세요.</li>
+</ul>
+<h2>계정 정지</h2>
+<p>이 약관을 어기면 따로 알리지 않고 내 콘텐츠를 지우거나 계정을 정지할 수 있어요. 언제든 설정에서 내 계정을 삭제할 수 있어요.</p>
+<h2>면책</h2>
+<p>앱은 있는 그대로 제공돼요. 서비스가 잘 돌아가도록 최선을 다하지만, 항상 쓸 수 있거나 오류가 없다고 보장하지는 않아요. 법이 허용하는 범위 안에서, 앱 사용으로 생긴 간접적인 손해에는 책임지지 않아요.</p>
+<h2>제3자 모델과 데이터</h2>
+<p>기기에서 고양이를 알아보는 모델은 Meta의 DINOv3를 바탕으로 하며 DINOv3 라이선스(DINOv3 License)에 따라 사용합니다. 라이선스 전문은 앱에 함께 들어 있습니다. 같은 고양이인지 알아보는 부분은 Cat Individual Images 데이터셋(Tzu-Yuan Lin 수집, CC BY 4.0)으로 학습했습니다. DINOv3 라이선스에 따라 모델을 리버스 엔지니어링하거나 군사 등 수출 통제 대상 용도로 사용할 수 없습니다.</p>
+<p>털 색, 털 길이, 나이를 추정하는 부분은 Google의 Open Images 데이터셋에 있는 고양이 사진으로 학습했습니다(사진은 각 저작자의 CC BY 2.0, 주석은 CC BY 4.0). 사진 저작자 목록: <a href="https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html">https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html</a></p>
+<h2>약관 변경</h2>
+<p>약관이 바뀌면 위의 시행일을 업데이트할게요. 크게 바뀌면 앱에서 알려 드릴게요. 바뀐 뒤에도 계속 사용하면 새 약관에 동의하는 거예요.</p>
+<h2>문의하기</h2>
+<p>이메일: <a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+<article lang="tr" id="tr" data-brand="Cornercat" data-title="Cornercat Kullanım Koşulları" hidden>
+<h1>Cornercat Kullanım Koşulları</h1>
+<p>Yürürlük tarihi: 6 Aralık 2026</p>
+<p>Cornercat, bağımsız geliştirici Bin Niki tarafından geliştirilir ve işletilir. Uygulamayı kullanarak bu koşulları kabul etmiş olursun. Hesabına giriş yapmadan ve paylaşılan profilleri kullanmadan önce lütfen aşağıdaki &quot;Paylaşılan profil kuralları&quot; bölümünü mutlaka sonuna kadar oku.</p>
+<h2>Kimler kullanabilir</h2>
+<ul>
+<li>En az 13 yaşında olmalısın.</li>
+<li>Giriş yapmadan telefondaki tüm özellikleri kullanabilirsin. Hesap yalnızca paylaşılan profiller için gerekir.</li>
+<li>Herkese bir hesap. Başkasının e-postasını kullanma, başkası gibi davranma.</li>
+</ul>
+<h2>Paylaşılan profil kuralları</h2>
+<p>Paylaşılan profillerdeki isimleri ve bilgileri, aynı kediyle karşılaşmış diğer bakıcıların hepsi görebilir. Uygunsuz içeriğe hiç tolerans göstermiyoruz. Şunları yazamazsın:</p>
+<ul>
+<li>Birine küfreden, onu aşağılayan, taciz eden ya da tehdit eden içerik.</li>
+<li>Cinsel içerik, şiddet, nefret ya da ayrımcılık içeren içerik.</li>
+<li>Hayvanlara zarar veren ya da hayvanlara nasıl zarar verileceğini öğreten içerik.</li>
+<li>Reklam, tanıtım, iletişim bilgisi, bağlantı.</li>
+<li>Başkalarının kişisel bilgileri, örneğin adı, adresi, telefonu.</li>
+<li>Bilerek yanlış yazılmış bilgiler ya da farklı kedileri bilerek birleştirmek.</li>
+</ul>
+<p>Uygulama bariz uygunsuz kelimelerin bir kısmını filtreler, ama filtre her şeyi yakalayamaz. Yazdığın içerikten sen sorumlusun.</p>
+<h2>Bildirme ve engelleme</h2>
+<ul>
+<li>Uygunsuz bir isim ya da bilgi görürsen, kedinin profil sayfasında sağ üstteki &quot;Daha fazla&quot; menüsünden bu profili bildirebilir ya da &quot;Diğer adı&quot; isim listesinden bir ismi engelleyebilirsin.</li>
+<li>Engelledikten sonra o bakıcıların yazdıklarını artık görmezsin.</li>
+<li>Bildirimi aldıktan sonra 24 saat içinde ilgileniriz: kurallara aykırı içeriği sileriz ve yazan kişinin hesabını kapatırız.</li>
+</ul>
+<h2>Senin içeriğin</h2>
+<ul>
+<li>Çektiğin fotoğraflar ve telefonunda yazdıkların senindir, fotoğraflar yüklenmez.</li>
+<li>Paylaşılan profillere yazdığın isimleri ve bilgileri bu kedinin diğer bakıcılarına göstermemize izin vermiş olursun. Kediyi ya da hesabını silersen bunlar da birlikte silinir.</li>
+</ul>
+<h2>Sokak kedilerine göz kulak olurken</h2>
+<ul>
+<li>Uygulamadaki bilgileri herkes birlikte ekler, yanlış olabilir. Kedi yaralı ya da hastaysa lütfen bir veterinere ya da yerel hayvan kurtarma kuruluşuna başvur.</li>
+<li>Sokak kedilerine göz kulak olurken kendi güvenliğine dikkat et, yerel yasalara ve kurallara uy, başkalarının evine ve mahremiyetine saygı göster.</li>
+</ul>
+<h2>Hesabın kapatılması</h2>
+<p>Bu koşulları ihlal edersen içeriğini silebilir ve hesabını ayrıca haber vermeden kapatabiliriz. Kendi hesabını istediğin zaman Ayarlar&#x27;dan silebilirsin.</p>
+<h2>Sorumluluk reddi</h2>
+<p>Uygulama olduğu gibi sunulur. Hizmetin düzgün çalışması için elimizden geleni yaparız, ama her zaman erişilebilir ve hatasız olacağını garanti etmeyiz. Yasaların izin verdiği ölçüde, uygulamanın kullanımından doğan dolaylı zararlardan sorumlu değiliz.</p>
+<h2>Üçüncü taraf modeller ve veriler</h2>
+<p>Kedileri cihaz üzerinde tanıyan model, Meta&#x27;nın DINOv3 modeline dayanır ve DINOv3 Lisansı (DINOv3 License) kapsamında kullanılır; lisansın tam metni uygulamayla birlikte verilir. Kedileri birbirinden ayırt eden kısım, Cat Individual Images veri setiyle eğitildi (Tzu-Yuan Lin tarafından toplandı, CC BY 4.0). DINOv3 Lisansı gereği model tersine mühendislikle incelenemez ve askerî ya da ihracat denetimine tabi başka amaçlarla kullanılamaz.</p>
+<p>Tüy rengini, tüy uzunluğunu ve yaşı tahmin eden kısım, Google&#x27;ın Open Images veri setindeki kedi fotoğraflarıyla eğitildi (fotoğraflar sahiplerince CC BY 2.0, etiketler CC BY 4.0 ile lisanslıdır). Fotoğraf sahipleri listesi: <a href="https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html">https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html</a></p>
+<h2>Koşulların güncellenmesi</h2>
+<p>Koşullar değişirse yukarıdaki yürürlük tarihini güncelleriz. Büyük değişikliklerde uygulama içinde sana haber veririz. Güncellemeden sonra kullanmaya devam edersen yeni koşulları kabul etmiş olursun.</p>
+<h2>Bize ulaş</h2>
+<p>E-posta: <a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+<article lang="th" id="th" data-brand="Cornercat" data-title="ข้อกำหนดการใช้งาน Cornercat" hidden>
+<h1>ข้อกำหนดการใช้งาน Cornercat</h1>
+<p>วันที่มีผลบังคับใช้: 6 ธันวาคม 2026</p>
+<p>Cornercat พัฒนาและดูแลโดยนักพัฒนาอิสระ Bin Niki การใช้แอปถือว่าคุณยอมรับข้อกำหนดนี้ ก่อนเข้าสู่ระบบและใช้โปรไฟล์ที่แชร์ โปรดอ่าน &quot;กติกาของโปรไฟล์ที่แชร์&quot; ด้านล่างให้จบ</p>
+<h2>ใครใช้ได้บ้าง</h2>
+<ul>
+<li>คุณต้องมีอายุ 13 ปีขึ้นไป</li>
+<li>ไม่ต้องเข้าสู่ระบบก็ใช้ฟีเจอร์ในเครื่องได้ครบทุกอย่าง มีแค่โปรไฟล์ที่แชร์เท่านั้นที่ต้องใช้บัญชี</li>
+<li>หนึ่งคนหนึ่งบัญชี ห้ามใช้อีเมลของคนอื่นหรือแอบอ้างเป็นคนอื่น</li>
+</ul>
+<h2>กติกาของโปรไฟล์ที่แชร์</h2>
+<p>ชื่อและข้อมูลในโปรไฟล์ที่แชร์ ผู้ดูแลคนอื่นที่เคยเจอแมวตัวเดียวกันจะเห็นได้ทั้งหมด เราไม่ยอมรับเนื้อหาที่ไม่เหมาะสมเลยแม้แต่น้อย คุณห้ามเขียน:</p>
+<ul>
+<li>เนื้อหาที่ด่าทอ ดูถูก คุกคาม หรือข่มขู่ใครก็ตาม</li>
+<li>เนื้อหาลามกอนาจาร ความรุนแรง ความเกลียดชัง หรือการเลือกปฏิบัติ</li>
+<li>เนื้อหาที่ทำร้ายสัตว์ หรือสอนให้ทำร้ายสัตว์</li>
+<li>โฆษณา การโปรโมต ช่องทางติดต่อ ลิงก์</li>
+<li>ข้อมูลส่วนตัวของคนอื่น เช่น ชื่อ ที่อยู่ เบอร์โทร</li>
+<li>ข้อมูลที่ตั้งใจเขียนผิด หรือตั้งใจรวมแมวคนละตัวเข้าด้วยกัน</li>
+</ul>
+<p>แอปจะกรองคำที่ไม่เหมาะสมอย่างชัดเจนได้บางส่วน แต่กรองได้ไม่หมด สิ่งที่คุณเขียน คุณต้องรับผิดชอบเอง</p>
+<h2>รายงานและบล็อก</h2>
+<ul>
+<li>ถ้าเห็นชื่อหรือข้อมูลที่ไม่เหมาะสม คุณรายงานโปรไฟล์นี้ได้จาก &quot;เพิ่มเติม&quot; มุมขวาบนของหน้าโปรไฟล์แมว หรือบล็อกชื่อนั้นได้ในรายชื่อ &quot;หรือเรียกว่า&quot;</li>
+<li>เมื่อบล็อกแล้ว คุณจะไม่เห็นสิ่งที่ผู้ดูแลเหล่านั้นเขียนอีก</li>
+<li>เราจะจัดการภายใน 24 ชั่วโมงหลังได้รับรายงาน: ลบเนื้อหาที่ผิดกฎ และระงับบัญชีของผู้โพสต์</li>
+</ul>
+<h2>เนื้อหาของคุณ</h2>
+<ul>
+<li>รูปที่คุณถ่ายและสิ่งที่คุณเขียนในมือถือเป็นของคุณ รูปจะไม่ถูกอัปโหลด</li>
+<li>ชื่อและข้อมูลที่คุณเขียนในโปรไฟล์ที่แชร์ คุณอนุญาตให้เราแสดงให้ผู้ดูแลคนอื่นของแมวตัวนี้เห็น เมื่อลบแมวตัวนี้หรือลบบัญชี สิ่งเหล่านี้จะถูกลบไปด้วย</li>
+</ul>
+<h2>ตอนดูแลแมวจร</h2>
+<ul>
+<li>ข้อมูลในแอปเป็นสิ่งที่ทุกคนช่วยกันเพิ่ม อาจไม่ถูกต้องเสมอไป ถ้าแมวบาดเจ็บหรือป่วย โปรดติดต่อสัตวแพทย์หรือองค์กรช่วยเหลือสัตว์ในพื้นที่</li>
+<li>ตอนดูแลแมวจร ระวังความปลอดภัยของตัวเองด้วย ปฏิบัติตามกฎหมายและข้อบังคับในพื้นที่ และเคารพที่พักอาศัยและความเป็นส่วนตัวของคนอื่น</li>
+</ul>
+<h2>การระงับบัญชี</h2>
+<p>ถ้าคุณละเมิดข้อกำหนดนี้ เราสามารถลบเนื้อหาของคุณและระงับบัญชีของคุณได้โดยไม่ต้องแจ้งล่วงหน้า คุณลบบัญชีของตัวเองได้ทุกเมื่อในการตั้งค่า</p>
+<h2>ข้อจำกัดความรับผิดชอบ</h2>
+<p>แอปนี้ให้บริการตามสภาพที่เป็นอยู่ เราจะพยายามอย่างเต็มที่ให้บริการทำงานได้ปกติ แต่ไม่รับประกันว่าจะใช้งานได้ตลอดเวลาหรือไม่มีข้อผิดพลาด ภายในขอบเขตที่กฎหมายอนุญาต เราไม่รับผิดชอบต่อความเสียหายทางอ้อมที่เกิดจากการใช้แอป</p>
+<h2>โมเดลและข้อมูลของบุคคลที่สาม</h2>
+<p>โมเดลที่ใช้จดจำแมวบนเครื่องพัฒนาจาก DINOv3 ของ Meta และใช้งานภายใต้สัญญาอนุญาต DINOv3 (DINOv3 License) โดยมีสำเนาสัญญาอนุญาตฉบับเต็มมาพร้อมกับแอป ส่วนที่ใช้แยกแยะว่าเป็นแมวตัวเดียวกันหรือไม่ฝึกด้วยชุดข้อมูล Cat Individual Images (รวบรวมโดย Tzu-Yuan Lin, CC BY 4.0) ตามสัญญาอนุญาต DINOv3 ห้ามทำวิศวกรรมย้อนกลับกับโมเดล และห้ามใช้เพื่อการทหารหรือวัตถุประสงค์อื่นที่อยู่ภายใต้การควบคุมการส่งออก</p>
+<p>ส่วนที่ใช้คาดเดาสีขน ความยาวขน และอายุ ฝึกด้วยภาพแมวจากชุดข้อมูล Open Images ของ Google (ภาพอนุญาตโดยเจ้าของภาพแต่ละคนภายใต้ CC BY 2.0 ส่วนคำอธิบายภาพอยู่ภายใต้ CC BY 4.0) รายชื่อเจ้าของภาพ: <a href="https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html">https://niiiiiki.github.io/cornercat-privacy/credits/open-images.html</a></p>
+<h2>การอัปเดตข้อกำหนด</h2>
+<p>เมื่อข้อกำหนดมีการเปลี่ยนแปลง เราจะอัปเดตวันที่มีผลบังคับใช้ด้านบน ถ้าเปลี่ยนแปลงมาก จะแจ้งให้คุณทราบในแอป ถ้ายังใช้งานต่อหลังการอัปเดต ถือว่าคุณยอมรับข้อกำหนดฉบับใหม่</p>
+<h2>ติดต่อเรา</h2>
+<p>อีเมล: <a href="mailto:binbin.nikiwen@gmail.com">binbin.nikiwen@gmail.com</a></p>
+</article>
+</main>
+<script>
+const pick = l => {
+  document.querySelectorAll('article').forEach(a => a.hidden = a.id !== l);
+  document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+  const a = document.getElementById(l);
+  document.documentElement.lang = a.lang;
+  document.querySelector('.brand').textContent = a.dataset.brand;
+  document.title = a.dataset.title;
+  try { history.replaceState(null, '', '#' + l); } catch (e) {}
+};
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => pick(b.dataset.lang));
+const hash = location.hash.slice(1);
+const nav = (navigator.language || 'en').toLowerCase();
+const fallback = /^zh-(hant|tw|hk|mo)\b/.test(nav) ? 'zh-Hant' : nav.split('-')[0];
+const supported = [...document.querySelectorAll('article')].map(a => a.id);
+pick(supported.includes(hash) ? hash : supported.includes(fallback) ? fallback : 'en');
+</script>
+</body>
+</html>
